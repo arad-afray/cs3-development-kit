@@ -1,0 +1,18 @@
+﻿=== CS3 SYSTEM INFORMATION ===
+Generated: 2026-12-24 13:31:27
+
+OS: Win32_OperatingSystem: Microsoft Windows 11 Pro.Caption
+CPU: Win32_Processor: Intel64 Family 6 Model 191 Stepping 2 (DeviceID = "CPU0").Name
+RAM: 31.75 GB
+GPU: Win32_VideoController: NVIDIA GeForce RTX 4060 (DeviceID = "VideoController1").Name
+VRAM: 4 GB
+
+Unity Version: 2022.1.24f1
+Unity Path: C:\Program Files\Unity 2022.1.24f1\Editor\Unity.exe
+Project Path: E:\cs3\New Unity Project
+
+Git Branch: develop
+Git Commit: 1b02df6fe1c3c8f1599adb314c23237cd5ed6cc0
+Git Status: 24 changes
+
+Repository: https://github.com/arad-afray/cs3

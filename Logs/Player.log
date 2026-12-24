@@ -1,0 +1,67 @@
+Mono path[0] = 'E:/cs3/New Unity Project/Builds/CS3-V3/CS3_Data/Managed'
+Mono config path = 'E:/cs3/New Unity Project/Builds/CS3-V3/MonoBleedingEdge/etc'
+Initialize engine version: 2022.1.24f1 (709dddfb713f)
+[Subsystems] Discovering subsystems at path E:/cs3/New Unity Project/Builds/CS3-V3/CS3_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 (ID=0x2882)
+    Vendor:   NVIDIA
+    VRAM:     7956 MB
+    Driver:   32.0.16.2147
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.063 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 0.982700 ms
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.192400 ms
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TMPro.TMP_Settings.get_defaultFontAsset () [0x00005] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.LoadFontAsset () [0x00016] in <826f778811eb4ece82ef0d687213c088>:0 
+  at TMPro.TextMeshProUGUI.Awake () [0x000a6] in <826f778811eb4ece82ef0d687213c088>:0 
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1692.
+Total: 0.449300 ms (FindLiveObjects: 0.058800 ms CreateObjectMapping: 0.022400 ms MarkObjects: 0.349000 ms  DeleteObjects: 0.019000 ms)
+
+[AutoScreenshot] Save path: E:\cs3\New Unity Project\Builds\Screenshots
+MainMenuUI: Buttons connected - Play:False, Settings:True, Quit:True
+MainMenuUI: Buttons connected - Play:False, Settings:True, Quit:True
+[AutoScreenshot] Menu screenshot saved to: E:\cs3\New Unity Project\Builds\Screenshots\menu-screenshot.png
+[AutoScreenshot] Current scene: MainMenu
+Settings clicked
+The dropdown template is not assigned. The template needs to be assigned and must have a child GameObject with a Toggle component serving as the item.
+The dropdown template is not assigned. The template needs to be assigned and must have a child GameObject with a Toggle component serving as the item.
+Joystick connected ("DualSense Wireless Controller").
+Setting up 8 worker threads for Enlighten.
